@@ -1,0 +1,10 @@
+
+sample_id,reservoir_name,date,latitude,longitude,density_cells_per_ml,severity
+MH001,Ujani Reservoir,2026-12-10,18.071,75.108,12500,low
+MH002,Khadakwasla Reservoir,2026-12-11,18.442,73.770,35000,moderate
+MH003,Panshet Reservoir,2026-12-12,18.390,73.600,115000,high
+MH004,Mulshi Reservoir,2026-12-12,18.520,73.500,18500,low
+MH005,Pawna Reservoir,2026-12-13,18.660,73.480,75000,moderate
+MH006,Jayakwadi Reservoir,2026-12-14,19.480,75.380,145000,high
+MH007,Koyna Reservoir,2026-12-14,17.400,73.750,45000,moderate
+MH008,Radhanagari Reservoir,2026-12-15,16.400,73.990,8000,low
